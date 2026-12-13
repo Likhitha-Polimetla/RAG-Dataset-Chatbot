@@ -22,7 +22,7 @@ st.set_page_config(
 # 2. DATASET PATH
 # =====================================================
 
-DATASET_PATH = "data/college_faq.csv"
+DATASET_PATH = "Data/college_faq.csv"
 
 
 # =====================================================
